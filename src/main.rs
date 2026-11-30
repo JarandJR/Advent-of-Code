@@ -5,6 +5,10 @@ use std::io::Write;
 fn main() {
     let today = Local::now();
     let year = today.year().to_string().trim().to_owned();
+    if today.month() != 12 {
+        println!("It is not desember yet!");
+        std::process::exit(0);
+    }
     let day = format!("{:02}", today.day().to_string().trim())
         .trim()
         .to_owned();

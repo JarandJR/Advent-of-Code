@@ -8,14 +8,14 @@ edition = "2021"
 [workspace]
 resolver = "2"
 
-members = [ "2023", "2024" , "2025", "common"]
+members = [ "2023", "2024" , "2025", "2026", "common"]
 
 [workspace.dependencies]
 itertools = "0.13.0"
-num_cpus = "1.16.0"
-chrono = "0.4.38"
+num_cpus = "1.17.0"
+chrono = "0.4.45"
 num-rational = "0.4.2"
-good_lp = { version = "1.14.2", features = ["microlp"], default-features = false }
+good_lp = { version = "1.15.3", features = ["microlp"], default-features = false }
 
 [dependencies]
-chrono = "0.4.38"
+chrono = "0.4.45"

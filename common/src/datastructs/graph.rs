@@ -34,12 +34,12 @@ where
 }
 
 pub struct Edge {
-    forward: usize,
-    backward: usize,
+    _forward: usize,
+    _backward: usize,
 }
 
 impl Edge {
-    pub fn new(backward: usize, forward: usize) -> Self {
-        Self { forward, backward }
+    pub fn new(_backward: usize, _forward: usize) -> Self {
+        Self { _forward, _backward }
     }
 }
