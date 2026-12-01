@@ -40,6 +40,9 @@ pub struct Edge {
 
 impl Edge {
     pub fn new(_backward: usize, _forward: usize) -> Self {
-        Self { _forward, _backward }
+        Self {
+            _forward,
+            _backward,
+        }
     }
 }
