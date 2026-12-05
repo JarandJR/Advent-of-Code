@@ -47,7 +47,7 @@ fn parse_and_solve_2(mut line_iter: impl Iterator<Item = String>) -> usize {
         *color_counts.entry(c).or_insert(0) += 1_usize;
     });
     let mut at = 'r';
-    program.chars().fold(0, |acc, c| {
+    program.chars().fold(0, |acc, _c| {
         for (c, max_dist) in dist_tbl
             .get(&at)
             .unwrap()
