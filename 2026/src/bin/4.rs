@@ -4,7 +4,9 @@ use common::io::parse_into_lines_automatic;
 
 fn main() {
     dbg!(parse_and_solve(parse_into_lines_automatic("4")));
-    dbg!(parse_and_solve(std::iter::once(parse_into_lines_automatic("4").collect::<String>())));
+    dbg!(parse_and_solve(std::iter::once(
+        parse_into_lines_automatic("4").collect::<String>()
+    )));
 }
 
 fn parse_and_solve(line_iter: impl Iterator<Item = String>) -> usize {
