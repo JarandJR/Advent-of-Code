@@ -148,5 +148,5 @@ fn day10_2() {
 #.#....S#.....#S#...#..S#
 #########################";
     let result = parse_and_solve_2(input.lines().map(|s| s.to_owned()));
-    assert_eq!(result, 21*16*34);
+    assert_eq!(result, 21 * 16 * 34);
 }
